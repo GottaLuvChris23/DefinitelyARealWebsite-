@@ -1,3 +1,5 @@
+theme: jekyll-theme-hacker
+
 # HELLO WELCOME TO THIS TOTALLY REAL WEBSITE!
 ![Welcome!](./flight.jpg)
 
