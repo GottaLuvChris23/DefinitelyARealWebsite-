@@ -1,4 +1,4 @@
-#**Here Is Some Info About My Self:**
+# Here Is Some Info About My Self:
 - I like to play Soccer
   ![WHAT A TIME.](./MexicoWC.jpg)
 - My favorite futbol team is FC Barcelona
