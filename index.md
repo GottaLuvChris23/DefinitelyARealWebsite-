@@ -1,4 +1,6 @@
-theme: jekyll-theme-Hacker
+emote_theme: pages-themes/hacker@v0.2.0
+plugins:
+- jekyll-remote-theme
 
 # HELLO WELCOME TO THIS TOTALLY REAL WEBSITE!
 ![Welcome!](./flight.jpg)
