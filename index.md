@@ -1,4 +1,5 @@
 # HELLO WELCOME TO THIS TOTALLY REAL WEBSITE!
+![Welcome!](./flight.jpg)
 
 **TOTALLY REAL.**
 
@@ -7,3 +8,4 @@
 **ANYWAYS, ENJOY YOUR VISIT.** 
 
 ## DON'T KNOW WHY YOUR STILL HERE HONESTLY...
+![...!](./yellow.jpg)
